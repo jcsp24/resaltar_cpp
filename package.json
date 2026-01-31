@@ -1,0 +1,39 @@
+{
+  "name": "resaltar-cc",
+  "displayName": "highlight c++",
+  "description": "resaltar c++, highlight c++",
+  "version": "0.0.1",
+  "icon": "./icon.png",
+  "publisher": "public-jcsp",
+  "engines": {
+    "vscode": "^1.108.1"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Black theme(jcsp) c++",
+        "uiTheme": "vs-dark",
+        "path": "./themes/c++-theme-black.json"
+      },
+      {
+        "label": "Light theme(jcsp) c++",
+        "uiTheme": "vs",
+        "path": "./themes/c++-theme-light.json"
+      }
+    ],
+    "languages": [{
+      "id": "c++",
+      "aliases": ["c++", "C++"],
+      "extensions": [".cpp",".cc",".c"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "c++",
+      "scopeName": "source.cpp",
+      "path": "./syntaxes/c++.tmLanguage.json"
+    }]
+  }
+}
